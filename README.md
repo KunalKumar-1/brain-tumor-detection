@@ -54,8 +54,10 @@ The Project will be loaded at:
 ```text
 http://localhost:7860
 ```
+## Project Sample
 
-
+![Project Sample](/images/sample2.png)
+ 
 ## API Endpoints
 
 ### `POST /predict`
